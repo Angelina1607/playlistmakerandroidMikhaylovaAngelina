@@ -1,4 +1,4 @@
-package com.example.playlist_maker_android_mikhaylovaangelina
+package com.example.playlist_maker_android_mikhaylovaangelina.ui.setting
 
 import android.content.Intent
 import android.net.Uri
@@ -38,6 +38,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.example.playlist_maker_android_mikhaylovaangelina.R
 import com.example.playlist_maker_android_mikhaylovaangelina.ui.theme.PlaylistmakerandroidMikhaylovaAngelinaTheme
 
 class SettingsActivity : ComponentActivity() {
