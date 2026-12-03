@@ -1,10 +1,12 @@
-package com.example.playlist_maker_android_mikhaylovaangelina
+package com.example.playlist_maker_android_mikhaylovaangelina.ui.navigation
 
 import androidx.compose.runtime.Composable
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
+import com.example.playlist_maker_android_mikhaylovaangelina.ui.setting.SettingsScreen
 import com.example.playlist_maker_android_mikhaylovaangelina.ui.MainScreen
+import com.example.playlist_maker_android_mikhaylovaangelina.ui.search.SearchScreen
 
 // 1. Enum-класс с перечислением имеющихся экранов
 enum class PlaylistScreen {

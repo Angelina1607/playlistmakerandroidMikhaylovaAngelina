@@ -32,7 +32,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.navigation.compose.rememberNavController
-import com.example.playlist_maker_android_mikhaylovaangelina.PlaylistHost
+import com.example.playlist_maker_android_mikhaylovaangelina.ui.navigation.PlaylistHost
 import com.example.playlist_maker_android_mikhaylovaangelina.R
 import com.example.playlist_maker_android_mikhaylovaangelina.ui.theme.PlaylistmakerandroidMikhaylovaAngelinaTheme
 

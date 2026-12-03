@@ -1,4 +1,4 @@
-package com.example.playlist_maker_android_mikhaylovaangelina
+package com.example.playlist_maker_android_mikhaylovaangelina.ui.search
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
